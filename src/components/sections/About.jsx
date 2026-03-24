@@ -7,7 +7,8 @@ import { TbSql } from "react-icons/tb";
 import { FaGitAlt } from "react-icons/fa";
 import { VscAzure } from 'react-icons/vsc'
 import { PERSONAL_INFO, ABOUT_STATS } from '../../utils/constants'
-import FadeIn from '../animations/FadeIn'
+import FadeIn from '../../components/animations/Fadein'
+// import FadeIn from "../animations/FadeIn"
 import RadialGradientBackground from '../backgrounds/RadialGradientBackground'
 
 const About = () => {

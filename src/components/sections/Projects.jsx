@@ -2,7 +2,9 @@ import React, { useState, useRef, useEffect } from 'react'
 import { projects, categories } from '../../data/projects'
 import { Briefcase, Target, Globe, Palette, Zap, ChevronLeft, ChevronRight, BarChart3, Database, Brain, TrendingUp } from 'lucide-react'
 import ProjectCard from '../ui/ProjectCard'
-import FadeIn from '../animations/FadeIn'
+import FadeIn from '../../components/animations/Fadein'
+
+// import FadeIn from '../animations/FadeIn'
 
 const Projects = () => {
 

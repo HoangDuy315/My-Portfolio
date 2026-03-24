@@ -4,7 +4,8 @@ import { IoAnalytics } from "react-icons/io5";
 import { SiReact, SiNextdotjs, SiTailwindcss, SiPython, SiAlteryx, SiNodedotjs, SiMongodb, SiMysql, SiStreamlit } from 'react-icons/si'
 import { PERSONAL_INFO, STATS } from "../../utils/constants"
 import { scrollToSection } from "../../hooks/useScrollSpy"
-import FadeIn from "../animations/FadeIn"
+// import FadeIn from "../animations/FadeIn"
+import FadeIn from '../../components/animations/Fadein'
 import RadialGradientBackground from '../backgrounds/RadialGradientBackground'
 
 const Hero = () => {

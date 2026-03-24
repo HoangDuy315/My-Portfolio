@@ -1,7 +1,9 @@
 import React, { useState, useRef } from 'react'
 import { ChevronLeft, ChevronRight, Award, ExternalLink } from 'lucide-react'
 import { certifications, certificationStats } from '../../data/certifications'
-import FadeIn from '../animations/FadeIn'
+import FadeIn from '../../components/animations/Fadein'
+
+// import FadeIn from '../animations/FadeIn'
 
 const Certifications = () => {
 

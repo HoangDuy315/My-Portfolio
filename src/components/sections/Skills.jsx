@@ -1,7 +1,9 @@
 import React from 'react'
 import { skills } from '../../data/skills'
 import * as Icons from 'lucide-react'
-import FadeIn from '../animations/FadeIn'
+import FadeIn from '../../components/animations/Fadein'
+
+// import FadeIn from '../animations/FadeIn'
 
 const Skills = () => {
 

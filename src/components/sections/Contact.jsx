@@ -1,7 +1,9 @@
 import React, { useState } from 'react'
 import { Mail, MapPin, Github, Linkedin, Facebook, Send, MessageSquare } from 'lucide-react'
 import { PERSONAL_INFO, SOCIAL_LINKS } from '../../utils/constants'
-import FadeIn from '../animations/FadeIn'
+import FadeIn from '../../components/animations/Fadein'
+
+// import FadeIn from '../animations/FadeIn'
 
 const Contact = () => {
 
