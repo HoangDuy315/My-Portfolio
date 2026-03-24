@@ -1,0 +1,50 @@
+export const certifications = [
+  {
+    id: 1,
+    name: 'Microsoft Certified: Azure AI Fundamentals',
+    issuer: 'Microsoft',
+    credentialId: '4E3B4D2D455EDFD5',
+    certificationNumber: 'Q7052D-A0AAEC',
+    earnedDate: 'November 28, 2025',
+    image: '/testimonials/cert1.png',
+    verifyUrl: 'https://learn.microsoft.com/en-us/users/me/credentials',
+  },
+  {
+    id: 2,
+    name: 'Microsoft Certified: Azure Data Fundamentals',
+    issuer: 'Microsoft',
+    credentialId: '14AF869894CA68AD',
+    certificationNumber: '72D718-6XF687',
+    earnedDate: 'November 3, 2025',
+    image: '/testimonials/cert2.png',
+    verifyUrl: 'https://learn.microsoft.com/en-us/users/me/credentials',
+  },
+  {
+    id: 3,
+    name: 'Microsoft Certified: Power Platform Fundamentals',
+    issuer: 'Microsoft',
+    credentialId: 'BF237C6007B922ED',
+    certificationNumber: '67D0Y9-09BFF4',
+    earnedDate: 'July 24, 2024',
+    image: '/testimonials/cert3.png',
+    verifyUrl: 'https://learn.microsoft.com/en-us/users/me/credentials',
+  },
+  {
+    id: 4,
+    name: 'ITIL® Foundation Certificate in IT Service Management',
+    issuer: 'PeopleCert',
+    credentialId: 'GR671754269ND',
+    candidateNumber: '9980052728050382',
+    earnedDate: 'March 17, 2025',
+    renewBy: 'March 17, 2028',
+    image: '/testimonials/cert4.png',
+    verifyUrl: 'https://www.peoplecert.org/verify',
+  },
+];
+
+export const certificationStats = [
+  { value: 'AI-900', label: 'Azure AI' },
+  { value: 'DP-900', label: 'Azure Data' },
+  { value: 'PL-900', label: 'Power Platform' },
+  { value: 'ITIL v4', label: 'Foundation' },
+];
